@@ -1,0 +1,22 @@
+# Qt Creator et compilations
+build/
+*/build/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+*.user
+*.user.*
+*.pro.user
+.qtcreator/
+.qtc_clangd/
+.idea/
+.DS_Store
+
+# Bases locales et paramètres privés
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+*.jks
+*.keystore
